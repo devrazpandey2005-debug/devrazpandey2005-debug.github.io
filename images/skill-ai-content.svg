@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="70%">
+      <stop offset="0%" stop-color="#2b173a"/><stop offset="60%" stop-color="#0a0c17"/><stop offset="100%" stop-color="#05060b"/>
+    </radialGradient>
+    <radialGradient id="core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffb86b" stop-opacity="0.8"/><stop offset="40%" stop-color="#ff5d8f" stop-opacity="0.4"/><stop offset="100%" stop-color="#07080d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="spark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffb86b"/><stop offset="50%" stop-color="#ff5d8f"/><stop offset="100%" stop-color="#7b5cff"/>
+    </linearGradient>
+    <filter id="f" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg)"/>
+  <circle cx="300" cy="180" r="170" fill="url(#core)"/>
+  <!-- Orbiting media cards -->
+  <g stroke-width="1.8">
+    <rect x="108" y="102" width="108" height="72" rx="12" fill="#171b38" fill-opacity="0.82" stroke="#35e0ff" stroke-opacity="0.7" transform="rotate(-10 162 138)"/>
+    <rect x="384" y="104" width="108" height="72" rx="12" fill="#171b38" fill-opacity="0.82" stroke="#ff5d8f" stroke-opacity="0.7" transform="rotate(10 438 140)"/>
+    <rect x="128" y="210" width="96" height="62" rx="12" fill="#171b38" fill-opacity="0.82" stroke="#7b5cff" stroke-opacity="0.7" transform="rotate(8 176 241)"/>
+    <rect x="378" y="212" width="96" height="62" rx="12" fill="#171b38" fill-opacity="0.82" stroke="#ffb86b" stroke-opacity="0.7" transform="rotate(-8 426 243)"/>
+  </g>
+  <!-- Energy filaments -->
+  <g stroke="url(#spark)" stroke-width="2" fill="none" stroke-opacity="0.75" filter="url(#f)">
+    <path d="M 210 145 Q 255 160 300 180"/>
+    <path d="M 390 145 Q 345 160 300 180"/>
+    <path d="M 220 238 Q 260 212 300 180"/>
+    <path d="M 382 238 Q 340 212 300 180"/>
+  </g>
+  <!-- Central AI starburst -->
+  <g transform="translate(300 180)" filter="url(#f)">
+    <path d="M 0,-66 Q 10,-12 66,0 Q 10,12 0,66 Q -10,12 -66,0 Q -10,-12 0,-66 Z" fill="url(#spark)"/>
+    <circle r="14" fill="#ffffff" fill-opacity="0.92"/>
+  </g>
+</svg>
