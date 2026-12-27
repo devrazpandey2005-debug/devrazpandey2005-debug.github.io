@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="70%">
+      <stop offset="0%" stop-color="#191938"/><stop offset="60%" stop-color="#090b16"/><stop offset="100%" stop-color="#05060b"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#35e0ff" stop-opacity="0.4"/><stop offset="100%" stop-color="#7b5cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="clip1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7b5cff"/><stop offset="100%" stop-color="#35e0ff"/>
+    </linearGradient>
+    <linearGradient id="clip2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffb86b"/><stop offset="100%" stop-color="#ff5d8f"/>
+    </linearGradient>
+    <filter id="f" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg)"/>
+  <circle cx="300" cy="180" r="165" fill="url(#glow)"/>
+  <!-- Preview monitor frame with play button -->
+  <rect x="175" y="54" width="250" height="134" rx="16" fill="#10142a" stroke="#35e0ff" stroke-opacity="0.65" stroke-width="2"/>
+  <circle cx="300" cy="121" r="32" fill="#7b5cff" fill-opacity="0.32" stroke="#35e0ff" stroke-width="2" filter="url(#f)"/>
+  <polygon points="292,106 320,121 292,136" fill="#ffffff" filter="url(#f)"/>
+  <!-- Timeline tracks -->
+  <g transform="translate(88 214)">
+    <rect x="0" y="0" width="150" height="24" rx="7" fill="url(#clip1)" fill-opacity="0.88"/>
+    <rect x="160" y="0" width="128" height="24" rx="7" fill="url(#clip2)" fill-opacity="0.88"/>
+    <rect x="298" y="0" width="126" height="24" rx="7" fill="url(#clip1)" fill-opacity="0.72"/>
+    <rect x="44" y="34" width="210" height="22" rx="7" fill="#7b5cff" fill-opacity="0.7"/>
+    <rect x="266" y="34" width="144" height="22" rx="7" fill="#35e0ff" fill-opacity="0.62"/>
+    <!-- Audio waveform bars -->
+    <g fill="#ffb86b" fill-opacity="0.85">
+      <rect x="12" y="72" width="6" height="18" rx="3"/><rect x="28" y="64" width="6" height="34" rx="3"/>
+      <rect x="44" y="70" width="6" height="22" rx="3"/><rect x="60" y="62" width="6" height="38" rx="3"/>
+      <rect x="76" y="74" width="6" height="14" rx="3"/><rect x="92" y="66" width="6" height="30" rx="3"/>
+      <rect x="108" y="72" width="6" height="18" rx="3"/><rect x="124" y="60" width="6" height="42" rx="3"/>
+      <rect x="140" y="68" width="6" height="26" rx="3"/><rect x="156" y="74" width="6" height="14" rx="3"/>
+      <rect x="172" y="64" width="6" height="34" rx="3"/><rect x="188" y="69" width="6" height="24" rx="3"/>
+      <rect x="204" y="62" width="6" height="38" rx="3"/><rect x="220" y="73" width="6" height="16" rx="3"/>
+      <rect x="236" y="66" width="6" height="30" rx="3"/><rect x="252" y="72" width="6" height="18" rx="3"/>
+      <rect x="268" y="64" width="6" height="34" rx="3"/><rect x="284" y="70" width="6" height="22" rx="3"/>
+      <rect x="300" y="60" width="6" height="42" rx="3"/><rect x="316" y="68" width="6" height="26" rx="3"/>
+      <rect x="332" y="74" width="6" height="14" rx="3"/><rect x="348" y="66" width="6" height="30" rx="3"/>
+      <rect x="364" y="70" width="6" height="22" rx="3"/><rect x="380" y="64" width="6" height="34" rx="3"/>
+      <rect x="396" y="72" width="6" height="18" rx="3"/>
+    </g>
+    <!-- Glowing playhead -->
+    <line x1="212" y1="-166" x2="212" y2="108" stroke="#35e0ff" stroke-width="2.5" filter="url(#f)"/>
+    <polygon points="203,-8 221,-8 212,6" fill="#35e0ff" filter="url(#f)"/>
+  </g>
+</svg>
