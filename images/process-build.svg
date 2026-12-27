@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#141a35"/>
+      <stop offset="55%" stop-color="#0b0d18"/>
+      <stop offset="100%" stop-color="#05060b"/>
+    </radialGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#35e0ff" stop-opacity="0.75"/>
+      <stop offset="35%" stop-color="#7b5cff" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#07080d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60eaff" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#7b5cff" stop-opacity="0.58"/>
+    </linearGradient>
+    <linearGradient id="leftFace" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#222a52" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0c1022" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="rightFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b2d7a" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#11152c" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="fil" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#35e0ff"/>
+      <stop offset="50%" stop-color="#7b5cff"/>
+      <stop offset="100%" stop-color="#ffb86b"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="400" cy="220" r="210" fill="url(#coreGlow)"/>
+
+  <!-- Concentric wireframe orbit rings -->
+  <g fill="none" stroke-opacity="0.45">
+    <ellipse cx="400" cy="225" rx="235" ry="72" stroke="#35e0ff" stroke-width="1.3" transform="rotate(-14 400 225)"/>
+    <ellipse cx="400" cy="225" rx="195" ry="88" stroke="#7b5cff" stroke-width="1.3" transform="rotate(24 400 225)"/>
+    <ellipse cx="400" cy="225" rx="145" ry="145" stroke="#35e0ff" stroke-dasharray="5 9" stroke-width="1"/>
+  </g>
+
+  <!-- Central shader filaments connecting blocks -->
+  <g stroke="url(#fil)" stroke-width="2" stroke-opacity="0.7" fill="none" filter="url(#glow)">
+    <path d="M 225 145 Q 315 160 400 218"/>
+    <path d="M 575 135 Q 490 155 400 218"/>
+    <path d="M 210 295 Q 305 280 400 218"/>
+    <path d="M 588 292 Q 495 270 400 218"/>
+    <path d="M 400 82 L 400 218"/>
+  </g>
+
+  <!-- Central assembling isometric core cluster -->
+  <!-- Lower cube -->
+  <g transform="translate(400 250)">
+    <polygon points="0,-36 52,-6 0,24 -52,-6" fill="url(#topFace)" stroke="#8df0ff" stroke-width="1.4"/>
+    <polygon points="-52,-6 0,24 0,76 -52,46" fill="url(#leftFace)" stroke="#35e0ff" stroke-opacity="0.55" stroke-width="1.2"/>
+    <polygon points="52,-6 0,24 0,76 52,46" fill="url(#rightFace)" stroke="#7b5cff" stroke-opacity="0.7" stroke-width="1.2"/>
+  </g>
+  <!-- Left floating cube -->
+  <g transform="translate(328 214)">
+    <polygon points="0,-30 42,-6 0,18 -42,-6" fill="url(#topFace)" fill-opacity="0.88" stroke="#8df0ff" stroke-width="1.4"/>
+    <polygon points="-42,-6 0,18 0,62 -42,38" fill="url(#leftFace)" stroke="#35e0ff" stroke-opacity="0.6" stroke-width="1.2"/>
+    <polygon points="42,-6 0,18 0,62 42,38" fill="url(#rightFace)" stroke="#7b5cff" stroke-opacity="0.7" stroke-width="1.2"/>
+  </g>
+  <!-- Right floating cube -->
+  <g transform="translate(472 214)">
+    <polygon points="0,-30 42,-6 0,18 -42,-6" fill="url(#topFace)" fill-opacity="0.88" stroke="#8df0ff" stroke-width="1.4"/>
+    <polygon points="-42,-6 0,18 0,62 -42,38" fill="url(#leftFace)" stroke="#35e0ff" stroke-opacity="0.6" stroke-width="1.2"/>
+    <polygon points="42,-6 0,18 0,62 42,38" fill="url(#rightFace)" stroke="#7b5cff" stroke-opacity="0.7" stroke-width="1.2"/>
+  </g>
+  <!-- Radiant top translucent cube -->
+  <g transform="translate(400 165)" filter="url(#glow)">
+    <polygon points="0,-38 56,-6 0,26 -56,-6" fill="url(#topFace)" stroke="#d9fbff" stroke-width="1.8"/>
+    <polygon points="-56,-6 0,26 0,76 -56,44" fill="#35e0ff" fill-opacity="0.22" stroke="#35e0ff" stroke-width="1.4"/>
+    <polygon points="56,-6 0,26 0,76 56,44" fill="#7b5cff" fill-opacity="0.32" stroke="#b9a8ff" stroke-width="1.4"/>
+  </g>
+
+  <!-- Outer assembling satellite cubes -->
+  <g transform="translate(225 145) scale(0.55)">
+    <polygon points="0,-30 42,-6 0,18 -42,-6" fill="url(#topFace)" stroke="#8df0ff" stroke-width="1.8"/>
+    <polygon points="-42,-6 0,18 0,58 -42,34" fill="url(#leftFace)" stroke="#35e0ff" stroke-width="1.4"/>
+    <polygon points="42,-6 0,18 0,58 42,34" fill="url(#rightFace)" stroke="#7b5cff" stroke-width="1.4"/>
+  </g>
+  <g transform="translate(575 135) scale(0.52)">
+    <polygon points="0,-30 42,-6 0,18 -42,-6" fill="url(#topFace)" stroke="#ffb86b" stroke-width="1.8"/>
+    <polygon points="-42,-6 0,18 0,58 -42,34" fill="url(#leftFace)" stroke="#35e0ff" stroke-width="1.4"/>
+    <polygon points="42,-6 0,18 0,58 42,34" fill="url(#rightFace)" stroke="#ffb86b" stroke-width="1.4"/>
+  </g>
+  <g transform="translate(210 295) scale(0.46)">
+    <polygon points="0,-30 42,-6 0,18 -42,-6" fill="#7b5cff" fill-opacity="0.6" stroke="#b9a8ff" stroke-width="1.8"/>
+    <polygon points="-42,-6 0,18 0,58 -42,34" fill="url(#leftFace)" stroke="#7b5cff" stroke-width="1.4"/>
+    <polygon points="42,-6 0,18 0,58 42,34" fill="url(#rightFace)" stroke="#35e0ff" stroke-width="1.4"/>
+  </g>
+  <g transform="translate(588 292) scale(0.48)">
+    <polygon points="0,-30 42,-6 0,18 -42,-6" fill="#35e0ff" fill-opacity="0.55" stroke="#8df0ff" stroke-width="1.8"/>
+    <polygon points="-42,-6 0,18 0,58 -42,34" fill="url(#leftFace)" stroke="#35e0ff" stroke-width="1.4"/>
+    <polygon points="42,-6 0,18 0,58 42,34" fill="url(#rightFace)" stroke="#7b5cff" stroke-width="1.4"/>
+  </g>
+  <g transform="translate(400 78) scale(0.4)">
+    <polygon points="0,-30 42,-6 0,18 -42,-6" fill="#ffb86b" fill-opacity="0.7" stroke="#ffe1b8" stroke-width="1.8"/>
+    <polygon points="-42,-6 0,18 0,58 -42,34" fill="url(#leftFace)" stroke="#35e0ff" stroke-width="1.4"/>
+    <polygon points="42,-6 0,18 0,58 42,34" fill="url(#rightFace)" stroke="#ffb86b" stroke-width="1.4"/>
+  </g>
+
+  <!-- Particle sparks -->
+  <circle cx="315" cy="112" r="3" fill="#35e0ff" filter="url(#soft)"/>
+  <circle cx="498" cy="96" r="2.8" fill="#ffb86b" opacity="0.9"/>
+  <circle cx="290" cy="340" r="3.5" fill="#7b5cff" filter="url(#soft)"/>
+  <circle cx="520" cy="346" r="2.8" fill="#35e0ff" opacity="0.85"/>
+  <circle cx="152" cy="212" r="2.2" fill="#ecebf5" opacity="0.65"/>
+  <circle cx="655" cy="210" r="2.5" fill="#7b5cff" opacity="0.8"/>
+</svg>
