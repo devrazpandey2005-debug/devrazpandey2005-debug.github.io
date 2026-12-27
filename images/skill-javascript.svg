@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="70%">
+      <stop offset="0%" stop-color="#241e12"/><stop offset="60%" stop-color="#0a0c17"/><stop offset="100%" stop-color="#05060b"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffb86b" stop-opacity="0.45"/><stop offset="100%" stop-color="#ffb86b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe066"/><stop offset="100%" stop-color="#ffb86b"/>
+    </linearGradient>
+    <filter id="f" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg)"/>
+  <circle cx="300" cy="180" r="160" fill="url(#glow)"/>
+  <rect x="135" y="68" width="330" height="224" rx="22" fill="#0f1325" fill-opacity="0.82" stroke="#ffb86b" stroke-opacity="0.5" stroke-width="2"/>
+  <circle cx="168" cy="96" r="5" fill="#ff5d8f"/><circle cx="188" cy="96" r="5" fill="#ffb86b"/><circle cx="208" cy="96" r="5" fill="#35e0ff"/>
+  <!-- Glowing curly braces -->
+  <g fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" filter="url(#f)">
+    <path d="M 225 136 C 195 136, 200 176, 178 188 C 200 200, 195 240, 225 240"/>
+    <path d="M 375 136 C 405 136, 400 176, 422 188 C 400 200, 405 240, 375 240"/>
+  </g>
+  <!-- Abstract syntax light bars -->
+  <g filter="url(#f)">
+    <rect x="248" y="150" width="76" height="10" rx="5" fill="#35e0ff"/>
+    <rect x="248" y="176" width="104" height="10" rx="5" fill="#7b5cff"/>
+    <rect x="248" y="202" width="60" height="10" rx="5" fill="#ffb86b"/>
+    <rect x="318" y="202" width="34" height="10" rx="5" fill="#ff5d8f"/>
+    <rect x="248" y="228" width="88" height="10" rx="5" fill="#35e0ff" fill-opacity="0.7"/>
+  </g>
+</svg>
