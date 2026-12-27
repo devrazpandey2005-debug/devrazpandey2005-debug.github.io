@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#151936"/>
+      <stop offset="55%" stop-color="#0b0d18"/>
+      <stop offset="100%" stop-color="#05060b"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#35e0ff" stop-opacity="0.42"/>
+      <stop offset="60%" stop-color="#35e0ff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#35e0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7b5cff" stop-opacity="0.48"/>
+      <stop offset="60%" stop-color="#7b5cff" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#7b5cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7b5cff" stop-opacity="0.30"/>
+      <stop offset="50%" stop-color="#1c2240" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#35e0ff" stop-opacity="0.20"/>
+    </linearGradient>
+    <linearGradient id="glass2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#35e0ff" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#7b5cff" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="edgeCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8bf0ff" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#7b5cff" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#35e0ff" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="bezierGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7b5cff"/>
+      <stop offset="50%" stop-color="#35e0ff"/>
+      <stop offset="100%" stop-color="#ffb86b"/>
+    </linearGradient>
+    <filter id="blurSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="blurGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <ellipse cx="470" cy="215" rx="260" ry="170" fill="url(#glowViolet)"/>
+  <ellipse cx="330" cy="245" rx="220" ry="145" fill="url(#glowCyan)"/>
+
+  <!-- Subtle perspective grid floor -->
+  <g stroke="#35e0ff" stroke-opacity="0.1" stroke-width="1">
+    <line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="0" y1="390" x2="800" y2="390"/>
+    <line x1="0" y1="425" x2="800" y2="425"/>
+    <line x1="400" y1="280" x2="40" y2="450"/>
+    <line x1="400" y1="280" x2="190" y2="450"/>
+    <line x1="400" y1="280" x2="320" y2="450"/>
+    <line x1="400" y1="280" x2="480" y2="450"/>
+    <line x1="400" y1="280" x2="610" y2="450"/>
+    <line x1="400" y1="280" x2="760" y2="450"/>
+  </g>
+
+  <!-- Floating back blueprint glass plane -->
+  <g transform="translate(400 225) rotate(-14) skewX(18) translate(-165 -110)">
+    <rect x="0" y="0" width="330" height="210" rx="18" fill="url(#glass1)" stroke="#7b5cff" stroke-opacity="0.55" stroke-width="1.5"/>
+    <g stroke="#a594ff" stroke-opacity="0.28" stroke-width="1">
+      <line x1="0" y1="42" x2="330" y2="42"/>
+      <line x1="0" y1="84" x2="330" y2="84"/>
+      <line x1="0" y1="126" x2="330" y2="126"/>
+      <line x1="0" y1="168" x2="330" y2="168"/>
+      <line x1="66" y1="0" x2="66" y2="210"/>
+      <line x1="132" y1="0" x2="132" y2="210"/>
+      <line x1="198" y1="0" x2="198" y2="210"/>
+      <line x1="264" y1="0" x2="264" y2="210"/>
+    </g>
+    <circle cx="98" cy="105" r="46" fill="none" stroke="#35e0ff" stroke-opacity="0.5" stroke-dasharray="6 5" stroke-width="1.5"/>
+    <circle cx="232" cy="105" r="34" fill="none" stroke="#ffb86b" stroke-opacity="0.45" stroke-width="1.2"/>
+  </g>
+
+  <!-- Middle UI glass card -->
+  <g transform="translate(408 214) rotate(-10) skewX(16) translate(-145 -96)">
+    <rect x="0" y="0" width="290" height="190" rx="18" fill="url(#glass2)" stroke="url(#edgeCyan)" stroke-width="1.8"/>
+    <circle cx="24" cy="22" r="4" fill="#ff5d8f" opacity="0.85"/>
+    <circle cx="39" cy="22" r="4" fill="#ffb86b" opacity="0.85"/>
+    <circle cx="54" cy="22" r="4" fill="#35e0ff" opacity="0.85"/>
+    <rect x="20" y="44" width="110" height="122" rx="12" fill="#0d1124" fill-opacity="0.5" stroke="#35e0ff" stroke-opacity="0.4"/>
+    <circle cx="75" cy="96" r="32" fill="none" stroke="#7b5cff" stroke-width="2" filter="url(#blurGlow)"/>
+    <polygon points="75,70 98,112 52,112" fill="none" stroke="#35e0ff" stroke-width="1.8"/>
+    <rect x="148" y="46" width="120" height="14" rx="7" fill="#ecebf5" fill-opacity="0.35"/>
+    <rect x="148" y="72" width="90" height="10" rx="5" fill="#35e0ff" fill-opacity="0.35"/>
+    <rect x="148" y="96" width="116" height="28" rx="8" fill="#7b5cff" fill-opacity="0.28" stroke="#7b5cff" stroke-opacity="0.6"/>
+    <rect x="148" y="136" width="76" height="28" rx="14" fill="url(#bezierGrad)" fill-opacity="0.85"/>
+  </g>
+
+  <!-- Glowing Bezier curve overlay & handles -->
+  <g filter="url(#blurGlow)">
+    <path d="M 135 285 C 245 110, 420 355, 655 128" fill="none" stroke="url(#bezierGrad)" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <g stroke="#ecebf5" stroke-opacity="0.65" stroke-width="1.2" stroke-dasharray="4 4">
+    <line x1="135" y1="285" x2="245" y2="110"/>
+    <line x1="655" y1="128" x2="495" y2="275"/>
+  </g>
+  <circle cx="245" cy="110" r="5" fill="#07080d" stroke="#7b5cff" stroke-width="2"/>
+  <circle cx="495" cy="275" r="5" fill="#07080d" stroke="#35e0ff" stroke-width="2"/>
+  <rect x="128" y="278" width="14" height="14" rx="3" fill="#7b5cff" stroke="#ffffff" stroke-width="1.5"/>
+  <rect x="386" y="206" width="14" height="14" rx="3" fill="#35e0ff" stroke="#ffffff" stroke-width="1.5"/>
+  <rect x="648" y="121" width="14" height="14" rx="3" fill="#ffb86b" stroke="#ffffff" stroke-width="1.5"/>
+
+  <!-- Floating bokeh particles -->
+  <g>
+    <circle cx="170" cy="120" r="4" fill="#35e0ff" opacity="0.6" filter="url(#blurSoft)"/>
+    <circle cx="620" cy="295" r="5" fill="#7b5cff" opacity="0.65" filter="url(#blurSoft)"/>
+    <circle cx="565" cy="90" r="3" fill="#ffb86b" opacity="0.8"/>
+    <circle cx="215" cy="340" r="3" fill="#35e0ff" opacity="0.7"/>
+    <circle cx="685" cy="215" r="2.5" fill="#ecebf5" opacity="0.6"/>
+    <circle cx="115" cy="195" r="2.5" fill="#7b5cff" opacity="0.8"/>
+  </g>
+</svg>
